@@ -422,6 +422,7 @@ jobs:
           AACkgeFQAAB0ZXN0cy9CaWRSdWxlc1Rlc3QuamF2YVBLBQYAAAAADgAOAE0EAABwVAAAAAA=
           AUTOBID_SOURCE
           unzip -q /tmp/autobid-source.zip -d project
+          echo "android.useAndroidX=true" > project/gradle.properties
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
         with:
